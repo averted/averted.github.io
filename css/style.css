@@ -33,6 +33,12 @@ p {
   margin: 0;
   padding: 0;
 }
+p.dead {
+  color: #b3b3b3;
+}
+p.dead > a {
+  color: #b3b3b3;
+}
 p.space {
   padding: 15px 0;
 }
