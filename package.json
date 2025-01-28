@@ -20,7 +20,7 @@
     "url": "http://averted.github.io/"
   },
   "devDependencies": {
-    "stylus": "^0.60.0",
+    "stylus": "^0.64.0",
     "uglify-js": "^3.17.4"
   }
 }
